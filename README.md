@@ -1,0 +1,2 @@
+# Etimologia_Vortaro_de_Esperanto
+世界语词源查询器
